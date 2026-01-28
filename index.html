@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>⚡Mini Online Code Editor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    ⚡Mini Online Code Editor
+</header>
+
+<div class="container">
+
+    <div class="editor-panel">
+
+        <div class="tabs">
+            <button class="tab active" data-tab="html">HTML</button>
+            <button class="tab" data-tab="css">CSS</button>
+            <button class="tab" data-tab="js">JavaScript</button>
+        </div>
+
+        <textarea id="html" class="active" placeholder="Type HTML here..."></textarea>
+        <textarea id="css" placeholder="Type CSS here..."></textarea>
+        <textarea id="js" placeholder="Type JavaScript here..."></textarea>
+
+        <div class="controls">
+            <!-- <button onclick="runCode()">Run</button> -->
+            <button onclick="clearCode()" class="danger">Clear</button>
+            <button onclick="resetCode()">Reset</button>
+        </div>
+
+    </div>
+
+    <div class="output-panel">
+        <iframe id="output"></iframe>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
